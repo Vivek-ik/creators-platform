@@ -523,7 +523,7 @@ function EmptyBookingsState() {
       </header>
 
       <section className="relative min-h-[400px] overflow-hidden rounded-[24px] bg-[#19181d] px-7 py-10 text-white sm:px-10 sm:py-12 lg:flex lg:items-center">
-        <div className="pointer-events-none absolute -right-10 top-1/2 h-[430px] w-[430px] -translate-y-1/2 rounded-full border border-white/[0.08]" />
+        <div className="pointer-events-none absolute -right-10 top-1/2 h-[500px] w-[500px] -translate-y-1/2 rounded-full border border-white/[0.08]" />
 
         <div className="pointer-events-none absolute right-[35px] top-1/2 h-[330px] w-[330px] -translate-y-1/2 rounded-full border border-white/[0.08]" />
 
@@ -559,23 +559,23 @@ function EmptyBookingsState() {
         </div>
 
         <div className="relative z-10 mt-12 flex min-h-[180px] flex-1 items-center justify-center lg:mt-0 lg:min-h-[300px]">
-          <div className="w-full max-w-[310px]">
+          <div className="w-full max-w-[280px]">
             <div className="rotate-[3deg] rounded-2xl bg-white p-4 text-[#202024] shadow-2xl">
               <div className="flex items-center justify-between">
-                <div className="flex items-center gap-3">
+                <div className="flex items-center gap-1">
                   <div className="grid h-7 w-7 place-items-center rounded-full bg-[#f2f2f4] text-[10px] font-semibold">
                     P
                   </div>
 
                   <div>
-                    <p className="text-xs font-semibold">Priya Sharma</p>
-                    <p className="mt-0.5 text-[10px] text-black">
+                    <p className="text-[13px] font-semibold">Priya Sharma</p>
+                    <p className="mt-0.5 text-[12px] text-[#5F5F69]">
                       Video · 30 min · Thu 4:00 PM
                     </p>
                   </div>
                 </div>
 
-                <p className="text-xs font-bold">₹1,500</p>
+                <p className="text-[13px] font-bold">₹1,500</p>
               </div>
 
               <div className="mt-4 grid grid-cols-2 gap-2">
