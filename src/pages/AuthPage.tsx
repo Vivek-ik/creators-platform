@@ -335,14 +335,14 @@ export function AuthPage() {
         </div>
         <div className="absolute inset-0 bg-white/40" />
       </div>
-  <button
-  type="button"
-  onClick={() => navigate('/')}
-  className="fixed left-4 top-4 z-30 flex h-9 w-9 items-center justify-center rounded-lg border border-gray-200 bg-white/90 text-gray-600 shadow-sm transition hover:bg-gray-100 hover:text-black sm:left-6 sm:top-6 sm:h-10 sm:w-10 lg:left-10 lg:top-10"
-  aria-label="Back to landing page"
->
-  <ChevronsLeft className="h-5 w-5 sm:h-[22px] sm:w-[22px]" />
-</button>
+ <button
+        type="button"
+        onClick={() => navigate("/")}
+        className="absolute right-20 top-100 z-30 flex h-10 w-10 items-center justify-center rounded-lg border border-gray-200 bg-white/90 text-black shadow-sm transition font-normal  hover:text-black sm:left-6 sm:top-6 sm:h-10 sm:w-10"
+        aria-label="Back to landing page"
+      >
+        <ChevronsLeft size={15} />
+      </button>
       
       <section className="relative z-10 w-full max-w-[560px] rounded-2xl border border-gray-200 bg-white px-7 py-9 shadow-panel sm:px-12">
         {step !== "entry" && (
