@@ -1,0 +1,12 @@
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+# Single-page app fallback: React Router (createBrowserRouter) handles routing
+# in the browser, so any path that doesn't match a real file is served index.html.
+# Static assets (JS, CSS, images) still resolve normally because Netlify only
+# applies this rule when no file exists at the requested path.
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
